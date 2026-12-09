@@ -1,0 +1,153 @@
+{
+  "generated_at_utc": "2026-12-09T23:52:08.109074+00:00",
+  "snapshots": [
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-09"
+  ],
+  "prices": [
+    {
+      "date": "2026-12-04",
+      "sol_usd": 68.84,
+      "sol_24h_change_pct": -3.429767122418486,
+      "btc_usd": 52591,
+      "btc_24h_change_pct": -11.62946572873908
+    },
+    {
+      "date": "2026-12-07",
+      "sol_usd": 60.78,
+      "sol_24h_change_pct": 6.099472576149565,
+      "btc_usd": 46223,
+      "btc_24h_change_pct": 7.252255171116234
+    },
+    {
+      "date": "2026-12-09",
+      "sol_usd": 62.24,
+      "sol_24h_change_pct": 3.6918168975206966,
+      "btc_usd": 50458,
+      "btc_24h_change_pct": 6.359374736610285
+    }
+  ],
+  "age_cohort_survival": {
+    "2026-12-04": {
+      "<1d": {
+        "n": 23,
+        "alive": 18,
+        "survival_pct": 78.3
+      },
+      "1-3d": {
+        "n": 3,
+        "alive": 3,
+        "survival_pct": 100.0
+      },
+      "3-7d": {
+        "n": 0,
+        "alive": 0,
+        "survival_pct": null
+      },
+      "7-30d": {
+        "n": 3,
+        "alive": 3,
+        "survival_pct": 100.0
+      },
+      ">30d": {
+        "n": 11,
+        "alive": 11,
+        "survival_pct": 100.0
+      }
+    },
+    "2026-12-07": {
+      "<1d": {
+        "n": 4,
+        "alive": 4,
+        "survival_pct": 100.0
+      },
+      "1-3d": {
+        "n": 3,
+        "alive": 3,
+        "survival_pct": 100.0
+      },
+      "3-7d": {
+        "n": 0,
+        "alive": 0,
+        "survival_pct": null
+      },
+      "7-30d": {
+        "n": 1,
+        "alive": 1,
+        "survival_pct": 100.0
+      },
+      ">30d": {
+        "n": 12,
+        "alive": 12,
+        "survival_pct": 100.0
+      }
+    },
+    "2026-12-09": {
+      "<1d": {
+        "n": 20,
+        "alive": 16,
+        "survival_pct": 80.0
+      },
+      "1-3d": {
+        "n": 0,
+        "alive": 0,
+        "survival_pct": null
+      },
+      "3-7d": {
+        "n": 0,
+        "alive": 0,
+        "survival_pct": null
+      },
+      "7-30d": {
+        "n": 0,
+        "alive": 0,
+        "survival_pct": null
+      },
+      ">30d": {
+        "n": 0,
+        "alive": 0,
+        "survival_pct": null
+      }
+    }
+  },
+  "longitudinal_cohorts": {
+    "2026-12-04": {
+      "as_of": "2026-12-09",
+      "cohort_size": 20,
+      "checked": 0,
+      "alive_now": 0,
+      "survival_rate_pct": null,
+      "days_elapsed": 5
+    },
+    "2026-12-09": {
+      "as_of": "2026-12-09",
+      "cohort_size": 20,
+      "checked": 0,
+      "alive_now": 0,
+      "survival_rate_pct": null,
+      "days_elapsed": 0
+    }
+  },
+  "coverage": {
+    "2026-12-04": {
+      "trending_n": 20,
+      "new_n": 20,
+      "errors": []
+    },
+    "2026-12-07": {
+      "trending_n": 20,
+      "new_n": 0,
+      "errors": [
+        "new_pools"
+      ]
+    },
+    "2026-12-09": {
+      "trending_n": 0,
+      "new_n": 20,
+      "errors": [
+        "trending_pools"
+      ]
+    }
+  }
+}

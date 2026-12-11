@@ -1,9 +1,10 @@
 {
-  "generated_at_utc": "2026-12-09T23:52:08.109074+00:00",
+  "generated_at_utc": "2026-12-11T01:02:24.052906+00:00",
   "snapshots": [
     "2026-12-04",
     "2026-12-07",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-11"
   ],
   "prices": [
     {
@@ -26,6 +27,13 @@
       "sol_24h_change_pct": 3.6918168975206966,
       "btc_usd": 50458,
       "btc_24h_change_pct": 6.359374736610285
+    },
+    {
+      "date": "2026-12-11",
+      "sol_usd": 58.62,
+      "sol_24h_change_pct": -4.517842341272329,
+      "btc_usd": 47331,
+      "btc_24h_change_pct": -4.858083620673933
     }
   ],
   "age_cohort_survival": {
@@ -109,6 +117,33 @@
         "alive": 0,
         "survival_pct": null
       }
+    },
+    "2026-12-11": {
+      "<1d": {
+        "n": 23,
+        "alive": 20,
+        "survival_pct": 87.0
+      },
+      "1-3d": {
+        "n": 3,
+        "alive": 3,
+        "survival_pct": 100.0
+      },
+      "3-7d": {
+        "n": 1,
+        "alive": 1,
+        "survival_pct": 100.0
+      },
+      "7-30d": {
+        "n": 2,
+        "alive": 2,
+        "survival_pct": 100.0
+      },
+      ">30d": {
+        "n": 11,
+        "alive": 11,
+        "survival_pct": 100.0
+      }
     }
   },
   "longitudinal_cohorts": {
@@ -148,6 +183,11 @@
       "errors": [
         "trending_pools"
       ]
+    },
+    "2026-12-11": {
+      "trending_n": 20,
+      "new_n": 20,
+      "errors": []
     }
   }
 }

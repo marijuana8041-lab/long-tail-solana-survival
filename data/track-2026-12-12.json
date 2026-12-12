@@ -1,0 +1,1129 @@
+{
+  "date": "2026-12-12",
+  "generated_at_utc": "2026-12-12T01:01:17.526494+00:00",
+  "client_mode": "public (no key)",
+  "direct_recheck_blocked": true,
+  "direct_recheck_note": "Pool detail endpoint returns 401 without an API key; direct alive re-checks need the Analyst key.",
+  "cohorts": {
+    "2026-12-04": {
+      "cohort_size": 20,
+      "checked": 0,
+      "alive_now": 0,
+      "survival_rate_pct": null,
+      "seen_again_in_later_snapshots": 0,
+      "days_elapsed": 8,
+      "pools": [
+        {
+          "address": "GD1qUpjmcYGZdEy76mHYAS5aL5DpS3xroSbovbah4CY1",
+          "name": "GOOPER / SOL",
+          "pool_created_at": "2026-12-04T01:55:00Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "CS4dPJwVQqAfmrHiUucT6PCn7HJSnV5z5xwYmDDXpUom",
+          "name": "GATE / SOL",
+          "pool_created_at": "2026-12-04T01:54:58Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "CWFGurZcVdUqK4Vw8wSTKV2HfLfYZnPGa6UXpLj2gWDv",
+          "name": "FIONA / SOL",
+          "pool_created_at": "2026-12-04T01:54:58Z",
+          "first_seen": "2026-12-04",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "HNDfSkmYoHg3aH1MstwdGgm31KBC6tbV5Y6xRBKFJHja",
+          "name": "Rise / SOL",
+          "pool_created_at": "2026-12-04T01:54:56Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "9xmVvvD27WdvopLvjjZS9w8rcDWKVLg9FGoaXCsiyTRX",
+          "name": "frosty / SOL",
+          "pool_created_at": "2026-12-04T01:54:52Z",
+          "first_seen": "2026-12-04",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "Ak1BgiYhLywR5XZ4tZf4h5fmu3FLBQJnXqtdbWkcsm45",
+          "name": "OTTER / SOL",
+          "pool_created_at": "2026-12-04T01:54:50Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "3s8fXRaXU81ipM6EsLgpTuP76KhUwfziLXHF34xCwF5F",
+          "name": "STRK / SOL",
+          "pool_created_at": "2026-12-04T01:54:49Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "FRL7RtRG5jyzuwt48aLLjiTSfR8F1ob6J5hWC6WXi5Zj",
+          "name": "JUNAGRESS / SOL",
+          "pool_created_at": "2026-12-04T01:54:48Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "5NxmWqJrhrjjzTAgv62eprNhRBbaH1xhMo47jCxHDHBk",
+          "name": "vrl / SOL",
+          "pool_created_at": "2026-12-04T01:54:47Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "GzNCTjdsCsLs92AvuYJXWK5wGGf3vcxFngRUim98nHMe",
+          "name": "DOLPHINU / SOL",
+          "pool_created_at": "2026-12-04T01:54:46Z",
+          "first_seen": "2026-12-04",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "DcrjFh8vBdrnXgXXzFdSoAF5pWi2fk8VFqv2Mm8kQnkW",
+          "name": "JAKEY / SOL",
+          "pool_created_at": "2026-12-04T01:54:46Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "HgxVyAvJUmRVVwbRSn6QrJmgJJj8YtRByi5yaxGun3gs",
+          "name": "Unfazed / SOL",
+          "pool_created_at": "2026-12-04T01:54:45Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "ECZfs2YU3qBaF95AdXcTrojptkA8a3gPpnMvBsawMsNp",
+          "name": "CHIMP / SOL",
+          "pool_created_at": "2026-12-04T01:54:45Z",
+          "first_seen": "2026-12-04",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "3NRHoALveLfrqUh83XMzoqNRUcmS3bUKyon5Kwa2Faf3",
+          "name": "QXRP / SOL",
+          "pool_created_at": "2026-12-04T01:54:44Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "FtY4sDrr2AmAGSrUXPhBUgaJsrUX35XogWQsCSxwT9An",
+          "name": "JAKEY / SOL",
+          "pool_created_at": "2026-12-04T01:54:36Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "5C8rz3uBCBVbdrfWxucYkC2Q2PFBdjDAtc923pDL3HJe",
+          "name": "BlockInu / SOL",
+          "pool_created_at": "2026-12-04T01:54:36Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "BYzhPZvzkfsVjKftHDQ4akrGKapsXDYh1gS6YaXRyV1S",
+          "name": "qhd82e1d98 / SOL",
+          "pool_created_at": "2026-12-04T01:54:35Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "6CUUwyjGHSpi3r6BgrbEQAwYtHjVLFStZsVa6zFJazzd",
+          "name": "MINECRAFT2 / SOL",
+          "pool_created_at": "2026-12-04T01:54:27Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "Eh8P9nTRknBZXMWUmVpyvvS1dCxivz7JKsTtHxbHuraN",
+          "name": "$BW / SOL",
+          "pool_created_at": "2026-12-04T01:54:22Z",
+          "first_seen": "2026-12-04",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        },
+        {
+          "address": "BybxbFJnTf7uGGDmqKJS54dHeCzCuegxGVVfKGSfvXyc",
+          "name": "LMAO / SOL",
+          "pool_created_at": "2026-12-04T01:54:20Z",
+          "first_seen": "2026-12-04",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {}
+        }
+      ]
+    },
+    "2026-12-09": {
+      "cohort_size": 20,
+      "checked": 0,
+      "alive_now": 0,
+      "survival_rate_pct": null,
+      "seen_again_in_later_snapshots": 20,
+      "days_elapsed": 3,
+      "pools": [
+        {
+          "address": "7UV51XLqLdK84JBLZnpu4CX8aHcHn81DsVejHAp7W2Tp",
+          "name": "mayhem / SOL",
+          "pool_created_at": "2026-12-09T23:38:58Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "2LXmv1PkouUcSrWG72s6RJUJKauCD66UHbFPjbYDBV61",
+          "name": "TFOR / SOL",
+          "pool_created_at": "2026-12-09T23:38:58Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "F6Rvmo1j5NWfZS8PK68or2zEBdhuoQPj9PMwVgoYVBxh",
+          "name": "Super64 / STONK",
+          "pool_created_at": "2026-12-09T23:38:58Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "44bCoJVtNCdZBhdNfpJt4knRLiNUEi3CXJcHGkSaA9sC",
+          "name": "DOOROC / SOL",
+          "pool_created_at": "2026-12-09T23:38:54Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "AMNkeWdKoyLKrdhqFccNzd62RgpsKY9aFYCu72iMmu9x",
+          "name": "HDG / SOL",
+          "pool_created_at": "2026-12-09T23:38:53Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "BHP5pRp6TYktaha6nD5aB2ATUs3NMhi3YQ2aVri8SsWd",
+          "name": "QEPE / WBTC",
+          "pool_created_at": "2026-12-09T23:38:51Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "D3nSonpuGnrbvJaW2BDbZHFAfLtH96RY2PXCvJVWab4E",
+          "name": "HAPPY / SOL",
+          "pool_created_at": "2026-12-09T23:38:48Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "9ZST6U969Z9b5FfJPnmB9rwuqcY27xMDnLXdZ5p2XUTr",
+          "name": "Yagi / SOL",
+          "pool_created_at": "2026-12-09T23:38:48Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "Ec46xSsXjW1Tu8eZ5WSN42x5eLni7f6PE3jSrnYYyBLJ",
+          "name": "$LOAD / SOL",
+          "pool_created_at": "2026-12-09T23:38:47Z",
+          "first_seen": "2026-12-09",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": false
+          }
+        },
+        {
+          "address": "ADSawvsac4JQamn6Lva1Q937CqaLfnvboXttEmo7hGA4",
+          "name": "RISKYGIGA / SOL",
+          "pool_created_at": "2026-12-09T23:38:46Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "Ajpk8NJ9JHtzGJJqhDmSAPdi8Rn39DMkTQhTj6ukjeXa",
+          "name": "nga / SOL",
+          "pool_created_at": "2026-12-09T23:38:44Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "8UEa7KMQPhxVcDHpv8UnDTdAjwGmwE6hrcVeADvVBMUE",
+          "name": "fypm / SOL",
+          "pool_created_at": "2026-12-09T23:38:42Z",
+          "first_seen": "2026-12-09",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": false
+          }
+        },
+        {
+          "address": "3C8Lak4GG6weon1svXLWyfGUjz1Ene3w9BXe1ydo3wS7",
+          "name": "Block / SOL",
+          "pool_created_at": "2026-12-09T23:38:42Z",
+          "first_seen": "2026-12-09",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": false
+          }
+        },
+        {
+          "address": "HmnWh1dQUHR66DoCcatGKi9QeLFgJ9Ffz4PvTyRfddSP",
+          "name": "GNB / SOL",
+          "pool_created_at": "2026-12-09T23:38:40Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "8A8MbruSEzyDfF11idFGLSL61oahGeF7TPkTd2sKdabE",
+          "name": "LLAMA / WETH",
+          "pool_created_at": "2026-12-09T23:38:38Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "ESt5JnP1GMgYiCnAuQzVPKhfyiGHyLwWDwurVffaHWb2",
+          "name": "moo / SOL",
+          "pool_created_at": "2026-12-09T23:38:32Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "Crn2nJBUCCKEXSNvck2EwWcgknXxKLZv2z3RXN8NwFAd",
+          "name": "MONEY / SOL",
+          "pool_created_at": "2026-12-09T23:38:31Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "CzsvKgWQiKyBcMsjLD5gaBRDLpGDWpF6SijPu2vrSPQ6",
+          "name": "mayhem / SOL",
+          "pool_created_at": "2026-12-09T23:38:30Z",
+          "first_seen": "2026-12-09",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": false
+          }
+        },
+        {
+          "address": "6iwUvFfHUTN4GCv2PXYPmfkJe2kTgCMF5DCXQ4273kGZ",
+          "name": "PUP / AMZNx",
+          "pool_created_at": "2026-12-09T23:38:29Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        },
+        {
+          "address": "BCp8q6KHGd4Y7yVMdzKntPhKZPJnnaX963MbdmUdaAKK",
+          "name": "LARPMAS / SOL",
+          "pool_created_at": "2026-12-09T23:38:29Z",
+          "first_seen": "2026-12-09",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-09": true
+          }
+        }
+      ]
+    },
+    "2026-12-11": {
+      "cohort_size": 20,
+      "checked": 0,
+      "alive_now": 0,
+      "survival_rate_pct": null,
+      "seen_again_in_later_snapshots": 20,
+      "days_elapsed": 1,
+      "pools": [
+        {
+          "address": "7xHi5rBq8wMZywfZNwYfj3Q1SHMjJmbuQMj13fCyHb4a",
+          "name": "DRAWLINE / SOL",
+          "pool_created_at": "2026-12-11T01:01:31Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "Et57TtjZdYrYMSEFLxfqjjK7wuq5E885m5h7859snaQJ",
+          "name": "GOOPER / SOL",
+          "pool_created_at": "2026-12-11T01:01:31Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "F4VhFL9EUtN2a3CNFpf7DGPKJ1993L5sXXmcDxhv6vcP",
+          "name": "Dog Think / SOL",
+          "pool_created_at": "2026-12-11T01:01:29Z",
+          "first_seen": "2026-12-11",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": false
+          }
+        },
+        {
+          "address": "82UzdEPjNy7KvuKWPLyptJmMPmWQ7onT2r7CFEu7bpC1",
+          "name": "santa inu / SOL",
+          "pool_created_at": "2026-12-11T01:01:28Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "67qgyhfhXNecYuQ2dxK5ngPQB6xspnmsV27sXfEBu6Aq",
+          "name": "made🇺🇸 / SOL",
+          "pool_created_at": "2026-12-11T01:01:28Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "3q982q78rmxB1EVsXaB6eYH4rrDfyfJkA6pM3MTP9BwF",
+          "name": "QEPE / SOL",
+          "pool_created_at": "2026-12-11T01:01:26Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "89HbNEBv72TJTJN1UXem6o4GBiXWvV2sUaKQnHf8PaFx",
+          "name": "MOONCAT / WBTC",
+          "pool_created_at": "2026-12-11T01:01:25Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "5q2wackyKCNVFQ6mEjWoRoTos6fgCf9BQ3BgY31kC6Pk",
+          "name": "BITCORN / WBTC",
+          "pool_created_at": "2026-12-11T01:01:21Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "p8pSN6tHirHJ7BDKjoFVw1N4FWHrWkKZCn92W8SX4vr",
+          "name": "BITCORN / WBTC",
+          "pool_created_at": "2026-12-11T01:01:18Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "25irFHwwo9Lr5ccE3YsaMEkLaNZQgFwwRbpfZukrMRpt",
+          "name": "2.9 / PUMP",
+          "pool_created_at": "2026-12-11T01:01:15Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "CZYrnnAsRNrrbuEjbzjcimWj1jj6bTWtDBTHfMzp9fVF",
+          "name": "BANDIT / SOL",
+          "pool_created_at": "2026-12-11T01:01:15Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "7y9bPjC6WXqkmtsRcuuzUExNFMQjm3VybU1NQa1s3VVh",
+          "name": "69 / SOL",
+          "pool_created_at": "2026-12-11T01:01:14Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "GrXrA7Ec9r2bmZ17p8WWLbbs5YVKjorjBoUcThsq3Rqr",
+          "name": "mewmax / SOL",
+          "pool_created_at": "2026-12-11T01:01:13Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "2utApsasgdaaECSpWYr8oDuRL2v23v8BMsNCRLvoNfka",
+          "name": "1B / SOL",
+          "pool_created_at": "2026-12-11T01:01:13Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "GQcuxQ9g2E5cWXdG9SgKsozrZ3Vu8P1phyi6WkjdYqd5",
+          "name": "BITCORN / WBTC",
+          "pool_created_at": "2026-12-11T01:01:11Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "7N6YfxHktkfk2E8bESbAYtWJ7m3PQN4ueZcZjMjVdTem",
+          "name": "$DEVBTC / SOL",
+          "pool_created_at": "2026-12-11T01:01:10Z",
+          "first_seen": "2026-12-11",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": false
+          }
+        },
+        {
+          "address": "8Q9YauuL7tMw7pxR9QzcmQkSbym5bvHQ6949zarhVqqx",
+          "name": "MOONCAT / WBTC",
+          "pool_created_at": "2026-12-11T01:01:10Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "5XrfxWKxyFr44U57wVEUX6TMrFzzUewESShWjQnfazjr",
+          "name": "matsu is ass / SOL",
+          "pool_created_at": "2026-12-11T01:01:09Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "2G6wmkpjePd3FuiQwX5LzytAuLxuyvAW5NRsTar1EJcD",
+          "name": "HATCAT / SOL",
+          "pool_created_at": "2026-12-11T01:01:08Z",
+          "first_seen": "2026-12-11",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": true
+          }
+        },
+        {
+          "address": "6A1F5z29HQ3XbJzyWnTJkrUuhhzXDCPLLVijXYrSHNVW",
+          "name": "MOONCAT / WBTC",
+          "pool_created_at": "2026-12-11T01:01:08Z",
+          "first_seen": "2026-12-11",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-11": false
+          }
+        }
+      ]
+    },
+    "2026-12-12": {
+      "cohort_size": 20,
+      "checked": 0,
+      "alive_now": 0,
+      "survival_rate_pct": null,
+      "seen_again_in_later_snapshots": 20,
+      "days_elapsed": 0,
+      "pools": [
+        {
+          "address": "AbjmJKLaJ9jqjeJnrgZXpzwd4Uamm7MQqrvFio2WaJ2j",
+          "name": "add bot / SOL",
+          "pool_created_at": "2026-12-12T01:00:02Z",
+          "first_seen": "2026-12-12",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": false
+          }
+        },
+        {
+          "address": "FbxLMC6ypKoLs67tUjAy4DrCuXCbCs2aTPHveCEGMbmm",
+          "name": "HANS / SOL",
+          "pool_created_at": "2026-12-12T00:59:56Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "B9n4MVrhxoDApEoCfN2Vg81zgcTsMxA9ebGMfqmPvGpR",
+          "name": "JUMP / SOL",
+          "pool_created_at": "2026-12-12T00:59:55Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "22XqH2iYRLSj2Q3N8ZTpSsBngN5o9oRL4JwHEvaruMhV",
+          "name": "WEIRDCAT / SOL",
+          "pool_created_at": "2026-12-12T00:59:51Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "2KYy4UxivWK8cdin1txqBcu9ZNA9sCQWJWkjF2DB4qTc",
+          "name": "add bot / SOL",
+          "pool_created_at": "2026-12-12T00:59:51Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "9q51tVMMxSSj7C9q7nj4ipYcAzCBepmpfR9tnEvAuHtv",
+          "name": "979555 / WBTC",
+          "pool_created_at": "2026-12-12T00:59:48Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "GBte4if6YP49cBNqzwBXoZxYsBTMmjpPkWcLii32Cymz",
+          "name": "Starknet / SOL",
+          "pool_created_at": "2026-12-12T00:59:47Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "DbJwwLQE3ttZAa37aUWiRHAQ1qyQaEhv1QnC2GoqUwP4",
+          "name": "979555 / WBTC",
+          "pool_created_at": "2026-12-12T00:59:43Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "F5XDUaZfNwQDtnRtrjFv4DhDa9tzkEv7EBm5cHNRXhWq",
+          "name": "979555 / SOL",
+          "pool_created_at": "2026-12-12T00:59:38Z",
+          "first_seen": "2026-12-12",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": false
+          }
+        },
+        {
+          "address": "FuHyU5KcJPJXfofA7tb6K4R1Y93bLRA7Tj5Xd9NJcomt",
+          "name": "HANDS / SOL",
+          "pool_created_at": "2026-12-12T00:59:38Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "DbJGYxcDGfA1ZzHsgu5xfAkfaBVgesArkDcScbsFCjbB",
+          "name": "HANDS / SOL",
+          "pool_created_at": "2026-12-12T00:59:37Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "BmYz7GC47ifhpXzuVbbehnF9Kiz9GcpLmZDyPXC6efG5",
+          "name": "HANDS / SOL",
+          "pool_created_at": "2026-12-12T00:59:35Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "GLWLjdHzLaASWjWRUJfHzpApyJMDQrX9hynfn2UXwxrw",
+          "name": "COAL / SOL",
+          "pool_created_at": "2026-12-12T00:59:35Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "7XDn9vp6mKmJGXbSguaqmn96C3rQf5if7Fuq47f3z4f",
+          "name": "HANDS / SOL",
+          "pool_created_at": "2026-12-12T00:59:35Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "J3wc4vA2winP5tT97oQxhs87D8SJ4aev39N5r8zb5aPv",
+          "name": "HANDS / SOL",
+          "pool_created_at": "2026-12-12T00:59:34Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "EXjmshGKpCzCBuQMqxEdApJcrfMY7pDVjngeNcjnETLV",
+          "name": "$AURA / SOL",
+          "pool_created_at": "2026-12-12T00:59:31Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "2EdsBgMjtNzLLeCheKG6FbVWwBMiRGvf1rXoT2BBx393",
+          "name": "agents / SOL",
+          "pool_created_at": "2026-12-12T00:59:29Z",
+          "first_seen": "2026-12-12",
+          "first_alive": false,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": false
+          }
+        },
+        {
+          "address": "A4swb3KtQx8Mkocu9UfYtRAsmtUfBveGpMNo2hTgvQJn",
+          "name": "Lone / SOL",
+          "pool_created_at": "2026-12-12T00:59:29Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "A717aqQh7YHzEHaka7bCQKCHrr2gRbHV4uM1qaknseXu",
+          "name": "979555 / WBTC",
+          "pool_created_at": "2026-12-12T00:59:28Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        },
+        {
+          "address": "H5d5LNJ5ADnMBBhD6gQVVKywkGcVX1LX2rNRvDNcViYB",
+          "name": "BEANER / USDC",
+          "pool_created_at": "2026-12-12T00:59:27Z",
+          "first_seen": "2026-12-12",
+          "first_alive": true,
+          "alive_now": null,
+          "reserve_usd_now": null,
+          "volume_h24_usd_now": null,
+          "tx_h24_now": null,
+          "seen_again_after_first_seen": {
+            "2026-12-12": true
+          }
+        }
+      ]
+    }
+  }
+}

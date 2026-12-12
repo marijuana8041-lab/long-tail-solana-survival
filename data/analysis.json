@@ -1,10 +1,11 @@
 {
-  "generated_at_utc": "2026-12-11T01:02:24.052906+00:00",
+  "generated_at_utc": "2026-12-12T01:00:59.788622+00:00",
   "snapshots": [
     "2026-12-04",
     "2026-12-07",
     "2026-12-09",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "prices": [
     {
@@ -34,6 +35,13 @@
       "sol_24h_change_pct": -4.517842341272329,
       "btc_usd": 47331,
       "btc_24h_change_pct": -4.858083620673933
+    },
+    {
+      "date": "2026-12-12",
+      "sol_usd": 57.47,
+      "sol_24h_change_pct": -1.9318446485708887,
+      "btc_usd": 47168,
+      "btc_24h_change_pct": -0.3159754911289473
     }
   ],
   "age_cohort_survival": {
@@ -144,19 +152,54 @@
         "alive": 11,
         "survival_pct": 100.0
       }
+    },
+    "2026-12-12": {
+      "<1d": {
+        "n": 24,
+        "alive": 21,
+        "survival_pct": 87.5
+      },
+      "1-3d": {
+        "n": 4,
+        "alive": 4,
+        "survival_pct": 100.0
+      },
+      "3-7d": {
+        "n": 1,
+        "alive": 1,
+        "survival_pct": 100.0
+      },
+      "7-30d": {
+        "n": 1,
+        "alive": 1,
+        "survival_pct": 100.0
+      },
+      ">30d": {
+        "n": 10,
+        "alive": 10,
+        "survival_pct": 100.0
+      }
     }
   },
   "longitudinal_cohorts": {
     "2026-12-04": {
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-11",
       "cohort_size": 20,
       "checked": 0,
       "alive_now": 0,
       "survival_rate_pct": null,
-      "days_elapsed": 5
+      "days_elapsed": 7
     },
     "2026-12-09": {
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-11",
+      "cohort_size": 20,
+      "checked": 0,
+      "alive_now": 0,
+      "survival_rate_pct": null,
+      "days_elapsed": 2
+    },
+    "2026-12-11": {
+      "as_of": "2026-12-11",
       "cohort_size": 20,
       "checked": 0,
       "alive_now": 0,
@@ -185,6 +228,11 @@
       ]
     },
     "2026-12-11": {
+      "trending_n": 20,
+      "new_n": 20,
+      "errors": []
+    },
+    "2026-12-12": {
       "trending_n": 20,
       "new_n": 20,
       "errors": []
